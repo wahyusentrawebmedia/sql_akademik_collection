@@ -1,0 +1,13 @@
+INSERT INTO akademik_makul_univfak (id_perguruan_tinggi, id, kelompok, kode_makul, nama_makul, id_fakultas, makul_agama, sks_tatap_muka, sks_praktikum, sks_praktek_lapangan, sks_simulasi, sks_total, create_at, mod_at, create_user, mod_user) VALUES
+( 1, '0e8bcb23-5d2e-4a26-be66-8b54c6599d83', 'UNIVERSITAS', 'U009', 'Pendidikan Bahasa Indonesia', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:34:54', '2025-03-05 14:58:51', '1', 'f1a32cad-8ac9-4a45-b836-ca8dea945c71'),
+( 1, '11e27099-fc77-4f3e-8f72-2165b05b170c', 'UNIVERSITAS', 'U012', 'Entrepreunership', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:37:47', '2024-11-18 13:01:45', '1', '1'),
+( 1, '4a1231e8-1a70-40e4-885f-b988aefad2f1', 'UNIVERSITAS', 'U007', 'HIV/AIDS', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:32:12', '2024-11-18 13:00:40', '1', '1'),
+( 1, '4b372bfd-0788-4b7e-9769-fcabe35f598f', 'UNIVERSITAS', 'U011', 'Bahasa Inggris 3', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:36:45', '2024-11-18 13:01:28', '1', '1'),
+( 1, '56e02e23-c9f5-4ecd-8584-e6ff4bacdfd5', 'UNIVERSITAS', 'U010', 'Komputer dan Analisis Data', '', false, 3, 0, 0, 0, 3, '2024-09-09 15:36:03', '2024-11-29 03:48:42', '1', 'f1a32cad-8ac9-4a45-b836-ca8dea945c71'),
+( 1, '73b44207-e21a-4c79-9dd2-48b6a2ce9f59', 'UNIVERSITAS', 'U001', 'Pendidikan Anti Korupsi', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:08:25', '2025-03-06 02:23:01', '1', 'f1a32cad-8ac9-4a45-b836-ca8dea945c71'),
+( 1, '780f39c1-7606-485b-ac22-8c6ec1a0e81c', 'UNIVERSITAS', 'U002', 'Pendidikan Agama', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:08:56', '2025-03-05 15:12:52', '1', 'f1a32cad-8ac9-4a45-b836-ca8dea945c71'),
+( 1, '7d5cdec6-cceb-4318-96b1-0f2fe38afdd9', 'UNIVERSITAS', 'U003', 'Pancasila', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:10:57', '2025-03-05 14:59:04', '1', 'f1a32cad-8ac9-4a45-b836-ca8dea945c71'),
+( 1, 'c69a20de-f846-4dd4-9afa-bc35e0d7590a', 'UNIVERSITAS', 'U006', 'Bahasa Inggris II', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:31:44', '2024-11-18 13:00:26', '1', '1'),
+( 1, 'e962a89b-dde7-4bb6-a094-36602752dce5', 'UNIVERSITAS', 'U004', 'Pendidikan Kewarganegaraan', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:24:17', '2024-11-18 13:00:11', '1', '1'),
+( 1, 'efc27967-d335-4ecd-ad98-653a96667b2b', 'UNIVERSITAS', 'U005', 'Bahasa Inggris I', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:30:12', '2024-11-18 13:00:19', '1', '1'),
+( 1, 'f3920029-f393-46df-bfad-44fdfacf64d1', 'UNIVERSITAS', 'U008', 'Mitigasi Bencana', '', false, 2, 0, 0, 0, 2, '2024-09-09 15:34:32', '2024-11-18 13:00:49', '1', '1');s
